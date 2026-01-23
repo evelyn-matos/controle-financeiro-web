@@ -3,7 +3,7 @@
 import { getProviders, signIn, ClientSafeProvider } from "next-auth/react";
 import { useEffect, useState } from "react";
 import { useSearchParams, useRouter } from "next/navigation";
-import { LoginForm } from "@/components/login-form copy";
+import { LoginForm } from "@/components/login-form";
 import { GalleryVerticalEnd } from "lucide-react";
 
 
